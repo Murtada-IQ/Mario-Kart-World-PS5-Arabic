@@ -1,0 +1,22 @@
+# Private game dumps and local reconstructed resources
+/payload/
+/payload-building-*/
+/originals/
+/source/
+/upload/
+/Mario_AR_Source*/
+/MKW_Logo_Source*/
+*.pkg
+*.nup
+*.nsp
+*.xci
+eboot.bin
+*.msarc
+*.bfotf.zs
+*.bfttf.zs
+*.blarc.zs
+*.bntx.zs
+*.zip
+*.log
+__pycache__/
+.DS_Store

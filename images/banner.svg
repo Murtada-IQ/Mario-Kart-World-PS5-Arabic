@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="540" viewBox="0 0 1600 540">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101e35"/><stop offset="1" stop-color="#06111e"/></linearGradient><linearGradient id="accent"><stop stop-color="#55f2c6"/><stop offset="1" stop-color="#42aaff"/></linearGradient></defs>
+<rect width="1600" height="540" rx="30" fill="url(#bg)"/>
+<path d="M0 438 435 150M0 495 480 176M90 540 530 230" stroke="#2a4059" stroke-width="2"/>
+<path d="M0 447 465 136" stroke="#55f2c6" stroke-width="5" opacity=".65"/>
+<circle cx="278" cy="267" r="145" fill="#12263b" stroke="url(#accent)" stroke-width="5"/>
+<circle cx="278" cy="267" r="123" fill="none" stroke="#3c647a" stroke-width="1"/>
+<text x="278" y="295" text-anchor="middle" font-family="Arial,sans-serif" font-size="85" font-weight="900" fill="#f4fbff">MIQ</text>
+<text x="278" y="342" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" letter-spacing="5" fill="#55f2c6">MURTADA IQ</text>
+<text x="1480" y="110" text-anchor="end" font-family="Arial,sans-serif" font-size="28" letter-spacing="3" fill="#55f2c6">MARIO KART WORLD · PS5</text>
+<text x="1480" y="234" text-anchor="end" font-family="Arial,sans-serif" font-size="91" font-weight="700" fill="#f4fbff">ماريو كارت وورلد</text>
+<text x="1480" y="322" text-anchor="end" font-family="Arial,sans-serif" font-size="57" font-weight="700" fill="#55f2c6">تعريب مرتضى الشمري</text>
+<path d="M665 367H1480" stroke="#30445a" stroke-width="2"/>
+<text x="1480" y="426" text-anchor="end" font-family="Arial,sans-serif" font-size="25" fill="#bbcee2">PortWorld · بيانات 1.8.0 · PPSA99180</text>
+<text x="1480" y="474" text-anchor="end" font-family="Arial,sans-serif" font-size="24" fill="#86a4bf">github.com/Murtada-IQ/Mario-Kart-World-PS5-Arabic</text>
+</svg>

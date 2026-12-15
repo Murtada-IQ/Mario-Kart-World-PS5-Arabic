@@ -1,0 +1,21 @@
+{
+  "project": "تعريب مرتضى الشمري",
+  "game_data": "1.8.0",
+  "title_id": "PPSA99180",
+  "resource_texts_fonts_console_test": {
+    "status": "confirmed_by_user",
+    "evidence": "User photos of title prompt, menus, character/kart/cup selection and post-race dialogs; user explicitly confirmed Arabic working."
+  },
+  "resource_files": 24,
+  "patch_reconstruction_byte_identical": true,
+  "patch_original_sha256_required": true,
+  "powershell_tree_sitter_parse": "passed for Setup, Prepare-Payload and Collect_Logo",
+  "windows_powershell_selftest": "awaiting GitHub Actions",
+  "installer_windows_gui_tested": false,
+  "installer_ps5_ftp_tested": false,
+  "arabic_title_graphic_integrated": false,
+  "in_game_author_credit_integrated": false,
+  "no_extracted_game_files_in_repository": true,
+  "no_pkg_nup_eboot_in_repository": true,
+  "github": "https://github.com/Murtada-IQ/Mario-Kart-World-PS5-Arabic"
+}

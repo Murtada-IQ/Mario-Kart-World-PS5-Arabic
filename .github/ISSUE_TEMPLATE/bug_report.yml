@@ -1,0 +1,34 @@
+name: مشكلة في التعريب أو التثبيت
+description: بلاغ يتضمن موضع المشكلة وإصدار اللعبة
+title: "[مشكلة] "
+body:
+  - type: input
+    id: game_version
+    attributes:
+      label: إصدار اللعبة وبناء PortWorld
+      description: مثل 1.8.0 ورقم بناء PortWorld إن كان معروفاً
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: نوع المشكلة
+      options:
+        - نص أو ترجمة
+        - خط أو اتجاه العربية
+        - تثبيت أو FTP
+        - توقف اللعبة
+        - شعار أو صورة
+  - type: textarea
+    id: details
+    attributes:
+      label: موضع المشكلة وخطوات ظهورها
+      description: أرفق لقطة من داخل اللعبة إن أمكن
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: السجل المتعلق بالمشكلة
+      description: أزل أي معلومات شخصية؛ لا ترفع ملفات اللعبة
+      render: text
