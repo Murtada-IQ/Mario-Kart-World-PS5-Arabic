@@ -248,7 +248,7 @@ if ($SelfTest) {
     $sample = "; test`r`nromfs = game.nup`r`n[display]`r`nfps = 60`r`n[controls]`r`nrumble = 1`r`n"
     $changed = Set-ModSetting $sample $true '/data/test/ar_murtada_123456789abc'
     if ((Get-ModSetting $changed).Value -ne '/data/test/ar_murtada_123456789abc') { throw 'Set failed' }
-    if ((Set-ModSetting $changed $false '') -cne $sample) { throw 'Uninstall roundtrip failed' }
+    if ((Set-ModSetting $changed $false '') -cne $sample) { throw ('Uninstall roundtrip failed; expected=' + ($sample | ConvertTo-Json -Compress) + '; actual=' + ((Set-ModSetting $changed $false '') | ConvertTo-Json -Compress)) }
     $duplicates = "romfs_mods = /old`nPW_ROMFS_MODS = /last`n[language]`nlang = en-US`n"
     if ((Get-ModSetting $duplicates).Value -ne '/last') { throw 'Last key must win' }
     $one = Set-ModSetting $duplicates $true '/new'
