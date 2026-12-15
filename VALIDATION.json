@@ -10,12 +10,21 @@
   "patch_reconstruction_byte_identical": true,
   "patch_original_sha256_required": true,
   "powershell_tree_sitter_parse": "passed for Setup, Prepare-Payload and Collect_Logo",
-  "windows_powershell_selftest": "awaiting GitHub Actions",
+  "windows_powershell_selftest": "passed on Windows GitHub Actions",
   "installer_windows_gui_tested": false,
   "installer_ps5_ftp_tested": false,
   "arabic_title_graphic_integrated": false,
   "in_game_author_credit_integrated": false,
   "no_extracted_game_files_in_repository": true,
   "no_pkg_nup_eboot_in_repository": true,
-  "github": "https://github.com/Murtada-IQ/Mario-Kart-World-PS5-Arabic"
+  "github": "https://github.com/Murtada-IQ/Mario-Kart-World-PS5-Arabic",
+  "windows_ci_run": "https://github.com/Murtada-IQ/Mario-Kart-World-PS5-Arabic/actions/runs/49664401164",
+  "windows_ci_commit": "5d9d684369ada392e7add0f12bcd865a94b01dd1",
+  "windows_checks": {
+    "powershell_native_parser": "passed",
+    "configuration_edit_and_restore": "passed",
+    "utf8_bom_preservation": "passed",
+    "native_csharp_delta_reconstruction": "passed",
+    "patch_file_checksums": "passed"
+  }
 }
