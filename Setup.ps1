@@ -22,7 +22,7 @@ function Get-ModSetting([string]$Text) {
 function Set-ModSetting([string]$Text, [bool]$Present, [string]$Value) {
     if ($Value.Contains("`r") -or $Value.Contains("`n")) { throw 'Invalid setting value.' }
     $bom = ''
-    if ($Text.StartsWith([string][char]65279)) { $bom = [string][char]65279; $Text = $Text.Substring(1) }
+    if ($Text.Length -gt 0 -and $Text[0] -eq [char]65279) { $bom = [string][char]65279; $Text = $Text.Substring(1) }
     $pattern = '(?im)^[\t ]*(?:PW_)?romfs_mods[\t ]*=[^\r\n]*(?:\r?\n|$)'
     $newline = "`n"
     if ($Text.Contains("`r`n")) { $newline = "`r`n" }
@@ -256,7 +256,7 @@ if ($SelfTest) {
     if (-not $one.Contains('lang = en-US')) { throw 'Language changed' }
     $bomText = [string][char]65279 + $sample
     $withBom = Set-ModSetting $bomText $true '/new'
-    if ((Get-ModSetting $withBom).Value -ne '/new' -or -not $withBom.StartsWith([string][char]65279)) { throw 'BOM handling failed' }
+    if ((Get-ModSetting $withBom).Value -ne '/new' -or $withBom[0] -ne [char]65279) { throw 'BOM handling failed' }
     if ((Set-ModSetting $withBom $false '') -cne $bomText) { throw 'BOM roundtrip failed' }
     if (Test-Path -LiteralPath (Join-Path $script:Base 'payload/manifest.tsv')) {
         $checked = @(Get-CheckedPayload)
@@ -321,7 +321,7 @@ $script:RemoveButton.Text = 'إلغاء التفعيل / استعادة السا
 $script:RemoveButton.Size = New-Object Drawing.Size(265,38); $script:RemoveButton.Add_Click({ Run-Operation $true })
 $form.Controls.Add($script:RemoveButton)
 $link = New-Object Windows.Forms.LinkLabel
-$link.Text = 'GitHub | playmurtada'; $link.Location = New-Object Drawing.Point(530,389)
+$link.Text = 'GitHub | Murtada-IQ'; $link.Location = New-Object Drawing.Point(530,389)
 $link.Size = New-Object Drawing.Size(170,25); $link.Add_LinkClicked({ Start-Process $script:GitHub })
 $form.Controls.Add($link)
 $script:LogBox = New-Object Windows.Forms.TextBox
