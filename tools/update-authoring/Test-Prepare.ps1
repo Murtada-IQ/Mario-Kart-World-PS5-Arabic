@@ -49,3 +49,5 @@ try {
 } finally {
     if (Test-Path -LiteralPath $fixture) { Remove-Item -LiteralPath $fixture -Recurse -Force }
 }
+# The last child deliberately fails. Do not leak that expected native exit code to Actions.
+$global:LASTEXITCODE = 0
