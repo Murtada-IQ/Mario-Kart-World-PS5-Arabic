@@ -24,7 +24,7 @@ function Check-Asset([string]$Root, $Item) {
 $temp = $null
 try {
     $spec = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'runtime-patch.json') -Raw | ConvertFrom-Json
-    $assets = @(Get-Content -LiteralPath (Join-Path $PSScriptRoot 'assets-index.json') -Raw | ConvertFrom-Json)
+    $assets = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'assets-index.json') -Raw | ConvertFrom-Json
     if (!$OutputFolder) { $OutputFolder = Join-Path $PSScriptRoot 'MKW_AR_Update_Files' }
     $OutputFolder = [IO.Path]::GetFullPath($OutputFolder)
     if (!$EbootPath) {
